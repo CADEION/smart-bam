@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: smart-bam-api
+    runtime: docker
+    dockerfilePath: ./smart_bam/backend/Dockerfile
+    dockerContext: ./smart_bam/backend
+    plan: free
+    envVars:
+      - key: PORT
+        value: 8000
